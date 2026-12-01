@@ -7,6 +7,17 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Axis</title>
         <item>
             <title>0.2.0</title>
+            <pubDate>Tue, 01 Dec 2026 12:46:20 -0500</pubDate>
+            <link>https://zndrrmr.github.io/axis-releases/</link>
+            <sparkle:version>206</sparkle:version>
+            <sparkle:shortVersionString>0.2.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[Sync uses far less CPU: a burst of edits no longer pins the Mac.
+]]></description>
+            <enclosure url="https://github.com/ZndrrMr/axis-releases/releases/download/v0.2.0-build.206/Axis.zip" length="4642632" type="application/octet-stream" sparkle:edSignature="jc+RaBSdmv6G109OQAEyJnRhK6IOa1fFV9jw+eU9KH+enlpFkt1lVNv00FU+zNUddRxyWT+F8+U9HKF/eazlAQ=="/>
+        </item>
+        <item>
+            <title>0.2.0</title>
             <pubDate>Sun, 01 Nov 2026 20:02:17 -0500</pubDate>
             <link>https://zndrrmr.github.io/axis-releases/</link>
             <sparkle:version>205</sparkle:version>
@@ -96,6 +107,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: chQAHsgaQpAS04KiMHco1wsUWjGn5uLUE+WxaOz3mVnRRK+/5aKMOWFQWoAO5UJfzFgvzyK1vonBV6juWhmKAg==
-length: 7901
+edSignature: mOGUXBd0v7Lr/GC7YGeezWVBrQvpmgAvEik7nXmbJkKlXogWd06oOGnNmRzNB+RQYRntbfWq2ECWB0dFqY6wCg==
+length: 8717
 -->
